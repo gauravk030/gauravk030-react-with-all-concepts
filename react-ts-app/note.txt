@@ -1,0 +1,106 @@
+https://react.dev/learn/escape-hatches
+https://codeburst.io/react-hooks-and-functional-programming-for-the-lazy-developer-e207a526b0f5
+https://react.dev/
+
+React Official Docs (with TS guide)
+https://react.dev/learn
+
+TypeScript for React Developers
+https://www.typescriptlang.org/docs/handbook/react.html
+
+W3Schools React TypeScript
+https://www.w3schools.com/react/react_typescript.asp
+
+freeCodeCamp - React + TypeScript Crash Course
+https://www.freecodecamp.org/news/react-typescript-tutorial-build-a-project/
+
+Scrimba (Interactive)
+https://scrimba.com/learn/learnreact
+
+https://react.dev/reference/react-dom/static
+
+
+src/
+├── features/
+│   ├── authentication/
+│   │   ├── components/
+│   │   ├── hooks/
+│   │   ├── services/
+│   │   ├── types/
+│   │   └── styles/
+│   ├── dashboard/
+│   │   ├── components/
+│   │   ├── hooks/
+│   │   ├── services/
+│   │   ├── types/
+│   │   └── styles/
+│   └── profile/
+│       ├── components/
+│       ├── hooks/
+│       ├── services/
+│       ├── types/
+│       └── styles/
+├── shared/
+│   ├── components/
+│   ├── hooks/
+│   ├── services/
+│   ├── types/
+│   └── styles/
+└── App.tsx
+Benefits
+
+
+JSX
+Props
+Hooks
+Lifecycle methods
+Components
+Embedding expressions in JSX
+Redux
+Context API
+React applications
+Components and function
+React Router
+State and props
+Virtual DOM
+Controlled components
+Higher-order components
+Introduction to React
+React Hooks
+React state
+State
+State management
+A react component
+Conditional rendering
+Functions and arrow functions
+JavaScript
+Show less
+
+
+Components, State, and Props:
+Understanding how to define component props and state with explicit types in TypeScript is fundamental. This ensures type safety when passing data between components and managing internal component data.
+Hooks (useState, useEffect, useContext, useRef, useCallback, useMemo):
+Typing the arguments and return values of React hooks is crucial for leveraging TypeScript's benefits. For example, explicitly typing the state in useState or dependencies in useEffect helps prevent common errors.
+Event Handling:
+Typing event objects and event handlers correctly is essential for ensuring type safety when interacting with DOM events.
+Conditional Rendering and List Rendering:
+While these are core React concepts, ensuring the types of data being rendered are consistent and handled correctly within conditional logic or when mapping over arrays is important.
+Context API:
+When using the Context API for global state management, defining the shape of the context value with TypeScript interfaces or types provides type safety throughout the application.
+Routing (e.g., React Router):
+If using a routing library, understanding how to type route parameters, location state, and navigation functions is important for type-safe routing.
+TypeScript-Specific Considerations in React:
+Interfaces and Types:
+Defining interfaces and types for props, state, data structures fetched from APIs, and other complex objects is paramount for enforcing data contracts and improving code readability.
+Generics:
+Utilizing generics in custom hooks or reusable components allows for more flexible and type-safe code that can work with various data types.
+Type Inference and Explicit Typing:
+Understanding when TypeScript can infer types automatically and when explicit type annotations are necessary is key to writing concise and effective TypeScript code.
+Union Types and Enums:
+Using these for handling different possible values or distinct states within your components enhances type safety and expressiveness.
+Optional Chaining and Nullish Coalescing:
+These JavaScript features, particularly useful with TypeScript, help safely access properties of potentially null or undefined values, reducing runtime errors.
+Type Assertions and Type Guards:
+Knowing when and how to safely narrow down types using assertions or type guards can be necessary in certain scenarios, although they should be used judiciously.
+Configuration (tsconfig.json):
+Understanding the tsconfig.json file and its options related to React and JSX (jsx, strict mode, etc.) is important for setting up the TypeScript environment correctly.

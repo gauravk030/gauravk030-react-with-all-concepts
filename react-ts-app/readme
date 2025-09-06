@@ -1,0 +1,16 @@
+### install new npm version
+# npm install -g npm@11.4.2
+
+## If You are running `create-react-app` 5.0.0, which is behind the latest release
+#npm uninstall -g create-react-app
+#npx clear-npx-cache
+#npm i create-react-app
+#npx create-react-app@latest my-app
+
+## For routing
+#npm i react-router-dom
+
+## create new project
+#npx create-react-app my-react-ts-app --template typescriptcd
+
+
